@@ -1,14 +1,14 @@
 #include "DMABuffer.hpp"
 #include "WLBuffer.hpp"
-#include "../../desktop/LayerSurface.hpp"
+#include "../../desktop/view/LayerSurface.hpp"
 #include "../../render/Renderer.hpp"
 #include "../../helpers/Format.hpp"
 
 #if defined(__linux__)
 #include <linux/dma-buf.h>
 #include <linux/sync_file.h>
-#include <sys/ioctl.h>
 #endif
+#include <sys/ioctl.h>
 
 using namespace Hyprutils::OS;
 
